@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: http://localhost:8000/posts
+  url: http://localhost:8000/posts/12644
   body:
     type: json
     data: ""

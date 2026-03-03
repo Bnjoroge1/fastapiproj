@@ -1,0 +1,15 @@
+info:
+  name: get specific post
+  type: http
+  seq: 6
+
+http:
+  method: DELETE
+  url: http://localhost:8000/posts/380345
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
