@@ -1,0 +1,26 @@
+info:
+  name: ceate post
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8000/posts
+  body:
+    type: json
+    data: |-
+      {
+        "title": "top beaches in flrida",
+        "content": "checkout these awesome points",
+        "draft": false,
+        "rating": 1,
+        "id": 3
+        
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
